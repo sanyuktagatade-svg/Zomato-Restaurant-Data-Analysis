@@ -1,2 +1,3 @@
-# Zomato-Restaurant-Data-Analysis
-Zomato Data Analysis using Python and Sentiment Analysis
+## Project Visualizations
+
+![Zomato Analysis](charts/zomato_15_visualizations.png)
