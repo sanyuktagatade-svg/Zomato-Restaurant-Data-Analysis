@@ -1,3 +1,5 @@
 ## Project Visualizations
 
-![Zomato Analysis](charts/zomato_15_visualizations.png)
+All 15 charts generated during the analysis:
+
+![Zomato 15 Charts](charts/zomato_15_visualizations.png)
